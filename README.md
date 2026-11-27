@@ -10,7 +10,8 @@
 ### 🎮 Gaming content creator.
 
 ### 🚀 Currently working on:
-    Web development with **HTML, CSS, and JavaScript**, as well as building applications with **C# (.NET)** integrated with lightweight databases.
+    Web development with **HTML, CSS, and JavaScript**,
+    as well as building applications with **C# (.NET)** integrated with lightweight databases.
 
 ### 👨‍💻 Technologies
 
