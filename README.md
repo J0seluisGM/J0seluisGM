@@ -19,6 +19,7 @@ Technologies
 - Java
 - Arduno
 - C# / .Net mediante visual studio community
+- sql / Mysql
 
   
 Goals
