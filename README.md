@@ -1,16 +1,21 @@
-## Hi there 👋
+Hi, I'm José 👋
+💻 Self-taught programmer.
 
-<!--
-**J0seluisGM/J0seluisGM** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🔧 Electronics enthusiast and device repair technician.
 
-Here are some ideas to get you started:
+🎮 Gaming content creator.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🚀 Currently working on:
+
+ESP32 Macro Pad / TourBox project
+Web development with HTML, CSS and JavaScript
+Learning Python
+Technologies
+HTML
+CSS
+JavaScript
+Python
+ESP32
+Goals
+Become a software developer
+Build useful hardware and software projects
