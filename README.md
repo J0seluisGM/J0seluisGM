@@ -12,8 +12,14 @@
 Web development with HTML, CSS and JavaScript
 
 Technologies
-![Java](https://shields.io)
-![HTML5](https://shields.io)
+<p align="left">
+  <img src="https://githubusercontent.com" alt="html5" width="40" height="40"/>
+  <img src="https://githubusercontent.com" alt="css3" width="40" height="40"/>
+  <img src="https://githubusercontent.com" alt="javascript" width="40" height="40"/>
+  <img src="https://githubusercontent.com" alt="java" width="40" height="40"/>
+  <img src="https://githubusercontent.com" alt="python" width="40" height="40"/>
+  <img src="https://githubusercontent.com" alt="git" width="40" height="40"/>
+</p>
 
 - HTML
 - CSS
