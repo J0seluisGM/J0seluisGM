@@ -1,4 +1,4 @@
-Hi, I'm José 👋
+# **Hi, I'm José** 👋
 💻 Self-taught programmer.
 
 🔧 Electronics enthusiast and device repair technician.
