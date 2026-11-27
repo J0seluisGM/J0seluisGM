@@ -19,6 +19,11 @@ Technologies
 - Java
 - Arduno
 - C# / .Net mediante visual studio community
+
+  ![C#](https://shields.io)
+![.NET](https://shields.io)
+![MySQL](https://shields.io)
+![Visual Studio](https://shields.io)
   
 Goals
 
