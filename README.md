@@ -9,7 +9,7 @@
 
 ### 🚀 Currently working on:
 
-Web development with HTML, CSS and JavaScript
+Desarrollo web con **HTML, CSS y JavaScript**, además de la creación de aplicaciones con **C# (.NET)** integradas con bases de datos ligeras.
 
 Technologies
 
