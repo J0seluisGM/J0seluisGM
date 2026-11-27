@@ -3,6 +3,7 @@
 ## :v: **About Me:**
 ### 💻 Self-taught programmer.
             🔭 I’m currently working on my Skills.
+            📫 How to reach me: Email - j0selgm@outlook.com
 
 ### 🔧 Electronics enthusiast and device repair technician.
 
