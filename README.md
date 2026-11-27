@@ -12,6 +12,8 @@
 Web development with HTML, CSS and JavaScript
 
 Technologies
+![Java](https://shields.io)
+![HTML5](https://shields.io)
 
 - HTML
 - CSS
@@ -20,8 +22,7 @@ Technologies
 - Arduno
 - C# / .Net mediante visual studio community
 - sql / Mysql
-![Java](https://shields.io)
-![HTML5](https://shields.io)
+
   
 Goals
 
