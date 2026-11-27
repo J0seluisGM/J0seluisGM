@@ -1,4 +1,6 @@
 # **Hi, I'm José** 👋
+
+## **About Me:**
 💻 Self-taught programmer.
 
 🔧 Electronics enthusiast and device repair technician.
