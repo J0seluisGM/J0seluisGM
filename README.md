@@ -2,7 +2,7 @@
 
 ## :v: **About Me:**
 ### 💻 Self-taught programmer.
-        🔭 I’m currently working on my Skills.
+            🔭 I’m currently working on my Skills.
 
 ### 🔧 Electronics enthusiast and device repair technician.
 
@@ -25,6 +25,5 @@ Web development with **HTML, CSS, and JavaScript**, as well as building applicat
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
  
 ### :star2: Goals
-
-Become a software developer.
-Build useful hardware and software projects.
+            Become a software developer.
+            Build useful hardware and software projects.
