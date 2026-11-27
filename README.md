@@ -1,13 +1,13 @@
 # **Hi, I'm José** 👋
 
 ## :v: **About Me:**
-###💻 Self-taught programmer.
+### 💻 Self-taught programmer.
 
-###🔧 Electronics enthusiast and device repair technician.
+### 🔧 Electronics enthusiast and device repair technician.
 
-###🎮 Gaming content creator.
+### 🎮 Gaming content creator.
 
-###🚀 Currently working on:
+### 🚀 Currently working on:
 
 ESP32 Macro Pad / TourBox project
 Web development with HTML, CSS and JavaScript
