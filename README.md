@@ -2,6 +2,7 @@
 
 ## :v: **About Me:**
 ### 💻 Self-taught programmer.
+        🔭 I’m currently working on my Skills.
 
 ### 🔧 Electronics enthusiast and device repair technician.
 
