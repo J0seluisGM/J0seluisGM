@@ -19,7 +19,7 @@ Technologies
 - Java
 - Arduno
 - C# / .Net mediante visual studio community
-- 
+  
 Goals
 
 Become a software developer
