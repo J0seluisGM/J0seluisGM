@@ -12,12 +12,15 @@
 Web development with HTML, CSS and JavaScript
 
 Technologies
-HTML
-CSS
-JavaScript
-Java
-Arduno
-C# / .Net mediante visual studio community
+
+- HTML
+- CSS
+- JavaScript
+- Java
+- Arduno
+- C# / .Net mediante visual studio community
+- 
 Goals
+
 Become a software developer
 Build useful hardware and software projects
